@@ -1,6 +1,12 @@
+<!-- <img src="https://komarev.com/ghpvc/?username=henrychung98&label=Profile%20Views&color=0e75b6&style=flat" /> -->
+
 # Hi, I'm Henry Chung
 
-## Software Engineer
+**Software Engineer**
+
+## GitHub Stats
+
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=HenryChung98&show_icons=true&theme=radical)
 
 🌐 Portfolio: [https://henrychung98.github.io/portfolio/](https://henrychung98.github.io/portfolio/)
 
