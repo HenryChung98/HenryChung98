@@ -16,8 +16,9 @@
 
 <br>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HenryChung98&show_icons=true&theme=github_dark&hide_border=true" alt="stats" />
 <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=HenryChung98&theme=github_dark&hide_border=true" alt="streak" />
+<!-- <img width="49%" src="https://github-readme-stats-three-zeta-t53qp06axq.vercel.app/api?username=HenryChung98&show_icons=true&theme=github_dark&hide_border=true" alt="stats" /> -->
+<!-- <img width="49%" src="https://github-readme-stats-three-zeta-t53qp06axq.vercel.app/api/top-langs/?username=HenryChung98&layout=compact&theme=github_dark&hide_border=true" alt="top-langs" /> -->
 
 </div>
 
