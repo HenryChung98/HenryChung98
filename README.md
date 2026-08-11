@@ -2,41 +2,24 @@
   <img src="https://komarev.com/ghpvc/?username=HenryChung98&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 </a> -->
 
-<table width="100%" style="border-collapse: collapse;">
-<tr>
-<td width="52%">
-
 <div align="center">
 
 # Henry Chung
+### Software Engineer
 
-**Software Engineer**
+<br> 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://henrychung98.github.io/portfolio/)
 [![Blog](https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=hashnode&logoColor=white)](https://henrychung98.github.io/blog/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/henry-chung-cs/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:henrychung.dev@gmail.com)
 
-</div>
+<br>
 
-</td>
-
-
-<td width="48%" valign="middle">
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=HenryChung98&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="HenryChung98's GitHub stats" />
-
-<br><br>
-
-<img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=HenryChung98&theme=github_dark&hide_border=true" alt="GitHub Streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=HenryChung98&show_icons=true&theme=github_dark&hide_border=true" alt="stats" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=HenryChung98&theme=github_dark&hide_border=true" alt="streak" />
 
 </div>
-
-</td>
-</tr>
-</table>
 
 ## Tech Stack
 
